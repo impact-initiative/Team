@@ -153,6 +153,8 @@
   .featured-body p { color: var(--body); font-size: 15.5px; margin-top: 12px; max-width: 760px; }
   .featured-meta { margin-top: 12px; font-size: 13px; color: var(--muted); font-weight: 600; }
   .featured-actions { margin-top: 20px; display: flex; flex-wrap: wrap; gap: 8px; }
+  .featured-media img { aspect-ratio: 21 / 9; }
+  @media (max-width: 640px) { .featured-media img { aspect-ratio: 16 / 9; } }
 
   .video-frame { position: relative; aspect-ratio: 16 / 9; background: #0d0f12; }
   .video-frame iframe, .video-frame video { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; object-fit: cover; }
@@ -394,7 +396,6 @@
       </a>
       <ul class="nav-links">
         <li><a href="#newsroom">Newsroom</a></li>
-        <li><a href="#upcoming">Upcoming</a></li>
         <li><a href="#about">About</a></li>
         <li><a href="#research">Research</a></li>
         <li><a href="#publications">Publications</a></li>
@@ -432,66 +433,22 @@
 <section id="newsroom" style="padding-top:8px;">
   <div class="container">
     <article class="panel featured">
+      <!-- Featured photo: drop it in at images/IMPACT1.jpg (hidden until the file exists) -->
+      <figure class="post-media featured-media" data-optional-media style="border-top:0;">
+        <img src="images/IMPACT1.jpg" alt="IMPACT 2026 workshop at ACM Multimedia 2026, Rio de Janeiro" />
+      </figure>
       <div class="featured-body">
-        <span class="featured-flag">Featured &middot; ABC News</span>
-        <h3>UQ Cyber Forensics Lab helps verify AI-generated FIFO influencer in ABC investigation</h3>
-        <p>ABC News investigated the social-media persona &ldquo;Bindi Raye&rdquo;, presented online as a young FIFO mining worker but found to be a generative-AI fabrication. The ABC asked the University of Queensland&rsquo;s Cyber Forensics Lab to independently examine the material for signs of AI generation.</p>
-        <p>Dr Priyanka Singh identified multiple indicators across the content, including lip-sync mismatches, frame inconsistencies and implausible shadows. The investigation highlights how increasingly convincing synthetic personas can exploit familiar identities and communities while making visual verification harder for everyday users.</p>
-        <p class="featured-meta">ABC News &middot; 24 September 2026</p>
+        <span class="featured-flag">Featured &middot; ACM Multimedia 2026</span>
+        <h3>IMPACT 2026 brings persuasion-aware misinformation research to ACM Multimedia in Rio de Janeiro</h3>
+        <p>Our lab co-organised <strong>IMPACT: Impact-aware Multimodal Persuasive Analysis and Contextual Trust</strong>, a full-day workshop held on 10 November 2026 as part of ACM Multimedia 2026 in Rio de Janeiro, Brazil. The workshop asked how multimedia misinformation is built to persuade, and what detection, provenance and verification need to look like once content is optimised for impact rather than simply manipulated.</p>
+        <p>The programme featured four keynotes from Mohan Kankanhalli (National University of Singapore), Vivek K. Singh (Rutgers University), Abdulmotaleb El Saddik (University of Ottawa) and Siwei Lyu (University at Buffalo).</p>
+        <p class="featured-meta">ACM Multimedia 2026 &middot; Rio de Janeiro, Brazil &middot; 10 November 2026</p>
         <div class="featured-actions">
-          <a class="btn btn-primary" href="https://www.abc.net.au/news/2026-09-24/ai-women-fifo-worker-adult-content/107158248" target="_blank" rel="noopener">Read the ABC investigation &rarr;</a>
-          <a class="btn btn-secondary" href="#detail-deepfake" data-open-area="deepfake">Explore our detection research &rarr;</a>
+          <a class="btn btn-primary" href="https://impact-initiative.github.io/" target="_blank" rel="noopener">Workshop website &rarr;</a>
+          <a class="btn btn-secondary" href="#publications">Our IMPACT papers &rarr;</a>
         </div>
       </div>
     </article>
-  </div>
-</section>
-
-<!-- ============================= FEED ============================= -->
-<!-- ===== UPCOMING EVENTS ===== -->
-<section id="upcoming" style="padding-top:20px;padding-bottom:6px;">
-  <div class="container">
-    <div class="section-head">
-      <div>
-        <div class="section-kicker">Upcoming</div>
-        <h2>Events we're running</h2>
-      </div>
-    </div>
-
-    <div class="upcoming-grid">
-      <article class="panel event-card">
-        <div class="event-head">
-          <div class="event-date"><b>Nov</b><span>10&ndash;14</span></div>
-          <div>
-            <h3>IMPACT 2026</h3>
-            <div class="event-sub">Workshop at ACM Multimedia 2026</div>
-          </div>
-        </div>
-        <p><strong>Impact-aware Multimodal Persuasive Analysis and Contextual Trust.</strong> A workshop on multimedia-native, persuasion-optimised misinformation, bringing together multimedia forensics, multimodal reasoning, provenance, trust, robustness and human-centred verification. The programme also includes the T-IMPACT Challenge.</p>
-        <p class="meta">Rio de Janeiro, Brazil &middot; 10&ndash;14 November 2026 &middot; Submissions closed &mdash; programme now confirmed</p>
-        <div class="links">
-          <a class="link" href="https://impact-initiative.github.io/" target="_blank" rel="noopener">Workshop website &rarr;</a>
-          <a class="link" href="#publications">Accepted papers &rarr;</a>
-        </div>
-      </article>
-
-      <article class="panel event-card">
-        <div class="event-head">
-          <div class="event-date"><b>Nov</b><span>19&ndash;20</span></div>
-          <div>
-            <h3>SDLT 2026</h3>
-            <div class="event-sub">10th Symposium on Distributed Ledger Technology</div>
-          </div>
-        </div>
-        <p>A forum for researchers, business leaders and policymakers working on distributed ledger technology &mdash; consensus and scalability, smart contracts, blockchain forensics and threat intelligence, decentralised identity, and post-quantum ledgers. Dr Priyanka Singh is a General Chair; accepted papers appear in Springer's CCIS series.</p>
-        <p class="meta">Building 42, UQ St Lucia &middot; Brisbane, Australia &middot; 19&ndash;20 November 2026</p>
-        <div class="deadline-flag"><b>Call for papers open.</b> Paper submissions close 15 September 2026; notification 15 October. Early-bird registration until 10 October.</div>
-        <div class="links">
-          <a class="link" href="https://symposium-dlt.org/10th/" target="_blank" rel="noopener">Symposium website &rarr;</a>
-          <a class="link" href="https://meteor.springer.com/SDLT2026" target="_blank" rel="noopener">Submit a paper &rarr;</a>
-        </div>
-      </article>
-    </div>
   </div>
 </section>
 
@@ -517,6 +474,120 @@
         </div>
 
         <div class="feed" id="feedList">
+
+          <!-- POST: SDLT 2026
+               Photos: images/SDLT1.jpg and images/SDLT2.jpg (each hides until the file exists) -->
+          <article class="panel post" data-cat="event">
+            <div class="post-head">
+              <div class="post-byline">
+                <strong>Dr Priyanka Singh &amp; Gagandeep Singh</strong>
+                <span>General Chair &middot; Event coordination &middot; SDLT 2026</span>
+                <time datetime="2026-11-19">19&ndash;20 November 2026</time>
+              </div>
+              <span class="post-tag">SDLT 2026</span>
+            </div>
+            <div class="post-body">
+              <h3>UQ hosts the 10th Symposium on Distributed Ledger Technology</h3>
+              <p>The tenth edition of SDLT came to UQ St Lucia on 19&ndash;20 November 2026, held in the Hawken Engineering Building and co-located with our Forensic Readiness Workshop the day before. Dr Priyanka Singh served as General Chair alongside Salil Kanhere (UNSW) and Shantanu Pal (Deakin University), with the lab coordinating the event on the ground.</p>
+              <p>Over two days, researchers, industry and policymakers worked through consensus and scalability, smart contracts, blockchain forensics and threat intelligence, decentralised identity and post-quantum ledgers. Accepted papers appear in Springer&rsquo;s CCIS series.</p>
+              <ul class="post-points">
+                <li><strong>Rajat Subhra Chakraborty</strong> (IIT Kharagpur) on blockchain for semiconductor supply-chain trust</li>
+                <li><strong>Dennis Desmond</strong> (RAVINN) on distributed ledgers as an evidence layer for AI-era cyber security</li>
+                <li><strong>Surya Nepal</strong> (CSIRO) on distributed trust for AI, quantum and 6G systems</li>
+                <li><strong>John Flood</strong> (Griffith University) on blockchain, trust, identity and society</li>
+              </ul>
+            </div>
+            <div class="post-media grid-2">
+              <figure data-optional-media>
+                <img src="images/SDLT1.jpg" alt="Keynote session at the 10th Symposium on Distributed Ledger Technology, UQ St Lucia" loading="lazy" />
+                <figcaption>SDLT 2026 &middot; UQ St Lucia &middot; November 2026</figcaption>
+              </figure>
+              <figure data-optional-media>
+                <img src="images/SDLT2.jpg" alt="Speakers and participants at SDLT 2026" loading="lazy" />
+                <figcaption>Speakers and participants &middot; SDLT 2026</figcaption>
+              </figure>
+            </div>
+            <div class="post-actions">
+              <a href="https://symposium-dlt.org/10th/" target="_blank" rel="noopener">Symposium website &rarr;</a>
+              <a href="#workshops">Related workshops &rarr;</a>
+            </div>
+          </article>
+
+          <!-- POST: Forensic Readiness Workshop
+               Photos: images/Forensic1.jpg and images/Forensic2.jpg -->
+          <article class="panel post" data-cat="event">
+            <div class="post-head">
+              <div class="post-byline">
+                <strong>AI-enabled Cyber Forensics Lab</strong>
+                <span>UQ Cyber Research Centre &middot; One-day workshop</span>
+                <time datetime="2026-11-18">18 November 2026</time>
+              </div>
+              <span class="post-tag">Workshop</span>
+            </div>
+            <div class="post-body">
+              <h3>Next Generation Forensic Readiness for Building Trust in Social Communications</h3>
+              <p>Ahead of SDLT, we ran a one-day workshop at the Hawken Engineering Building, led by Dr Priyanka Singh and coordinated by Gagandeep Singh. Talks, hands-on learning and project demonstrations were organised in three themes: digital forensics and investigative readiness; misinformation, AI verification and trustworthy communications; and cyber resilience, compliance and threat detection.</p>
+              <p>Mike Cohen (Rapid7) opened with a keynote on forensic readiness through endpoint agents, and Prof. Parag Rughani (National Forensic Sciences University, India) led a two-part hands-on digital forensics session. Dr Anne Kruger (UQ) spoke on credibility signalling, Matt Walker (CyberAgile) presented a tamper-evident architecture for small healthcare providers, and Prof. Rajat Subhra Chakraborty (IIT Kharagpur) and Anurag Dutta gave a talk with a live demo on visual techniques for malware and network traffic detection.</p>
+              <ul class="post-points">
+                <li><strong>Student demo:</strong> V8 heap analysis for malware detection (Jack Holman and Noah Trevena)</li>
+                <li><strong>AEA Ignite showcase:</strong> APMM, Authentication and Provenance of Manipulated Multi-Media (Gagandeep Singh, Samudi Amarasinghe and Lukas Zhang), covering multimedia authentication, evidence-based misinformation detection and graph-based analysis</li>
+              </ul>
+            </div>
+            <div class="post-media grid-2">
+              <figure data-optional-media>
+                <img src="images/Forensic1.jpg" alt="Keynote at the Next Generation Forensic Readiness workshop, Hawken Engineering Building, UQ" loading="lazy" />
+                <figcaption>Forensic Readiness Workshop &middot; Hawken Engineering Building &middot; 18 November 2026</figcaption>
+              </figure>
+              <figure data-optional-media>
+                <img src="images/Forensic2.jpg" alt="Speakers, organisers and participants at the Forensic Readiness workshop" loading="lazy" />
+                <figcaption>Speakers, organisers and participants &middot; 18 November 2026</figcaption>
+              </figure>
+            </div>
+            <div class="post-actions">
+              <a href="https://impact-initiative.github.io/Forensic-Readiness/" target="_blank" rel="noopener">Workshop site &rarr;</a>
+              <a href="#detail-multimodal" data-open-area="multimodal">Our misinformation research &rarr;</a>
+            </div>
+          </article>
+
+          <!-- POST: IMPACT 2026 @ ACM MM, Rio
+               Photos: images/IMPACT1.jpg (also used as the featured image) and images/IMPACT2.jpg -->
+          <article class="panel post" data-cat="event">
+            <div class="post-head">
+              <div class="post-byline">
+                <strong>IMPACT 2026 Organising Committee</strong>
+                <span>ACM Multimedia 2026 &middot; Rio de Janeiro, Brazil</span>
+                <time datetime="2026-11-10">10 November 2026</time>
+              </div>
+              <span class="post-tag">ACM MM 2026</span>
+            </div>
+            <div class="post-body">
+              <h3>IMPACT 2026 workshop held at ACM Multimedia in Rio de Janeiro</h3>
+              <p>IMPACT ran as a full-day workshop at ACM Multimedia 2026, organised by Dr Priyanka Singh, Prof. Xue Li (UQ), Prof. Pradeep K. Atrey (University at Albany, SUNY) and Gagandeep Singh. Of ten submissions, nine went to full review and eight were accepted, four of them from our lab.</p>
+              <p>Four keynotes framed the day: Mohan Kankanhalli (NUS), Vivek K. Singh (Rutgers), Abdulmotaleb El Saddik (University of Ottawa) and Siwei Lyu (University at Buffalo). A dedicated session presented the T-IMPACT Challenge, built on our severity-aware benchmark for contextual image&ndash;text manipulation.</p>
+            </div>
+            <div class="post-media grid-2">
+              <figure data-optional-media>
+                <img src="images/IMPACT1.jpg" alt="IMPACT 2026 workshop session at ACM Multimedia 2026, Rio de Janeiro" loading="lazy" />
+                <figcaption>IMPACT 2026 &middot; ACM Multimedia &middot; Rio de Janeiro</figcaption>
+              </figure>
+              <figure data-optional-media>
+                <img src="images/IMPACT2.jpg" alt="Speakers and attendees at the IMPACT 2026 workshop" loading="lazy" />
+                <figcaption>Keynotes and paper sessions &middot; 10 November 2026</figcaption>
+              </figure>
+              <figure data-optional-media>
+                <img src="images/IMPACT3.jpg" alt="Organisers and speakers with the IMPACT 2026 banner, Rio de Janeiro" loading="lazy" />
+                <figcaption>Organisers and speakers &middot; IMPACT 2026</figcaption>
+              </figure>
+              <figure data-optional-media>
+                <img src="images/IMPACT4.jpg" alt="Presentation during the IMPACT 2026 workshop" loading="lazy" />
+                <figcaption>Paper presentation &middot; IMPACT 2026</figcaption>
+              </figure>
+            </div>
+            <div class="post-actions">
+              <a href="https://impact-initiative.github.io/" target="_blank" rel="noopener">Workshop website &rarr;</a>
+              <a href="#publications">Our IMPACT papers &rarr;</a>
+            </div>
+          </article>
 
           <!-- POST: ABC News AI-generated FIFO influencer investigation -->
           <article class="panel post" data-cat="media">
@@ -814,11 +885,11 @@
       <!-- ===== RIGHT RAIL ===== -->
       <aside class="rail" aria-label="Lab summary and quick links">
         <div class="panel rail-card">
-          <h3>Upcoming events</h3>
+          <h3>Recent events</h3>
           <ul class="rail-links">
-            <li><a href="https://impact-initiative.github.io/" target="_blank" rel="noopener">IMPACT 2026 @ ACM MM &middot; 10&ndash;14 Nov &middot; Rio de Janeiro</a></li>
             <li><a href="https://symposium-dlt.org/10th/" target="_blank" rel="noopener">SDLT 2026 &middot; 19&ndash;20 Nov &middot; UQ St Lucia</a></li>
-            <li><a href="https://meteor.springer.com/SDLT2026" target="_blank" rel="noopener">SDLT 2026 call for papers &middot; closes 15 Sep</a></li>
+            <li><a href="https://impact-initiative.github.io/Forensic-Readiness/" target="_blank" rel="noopener">Forensic Readiness Workshop &middot; 18 Nov &middot; UQ St Lucia</a></li>
+            <li><a href="https://impact-initiative.github.io/" target="_blank" rel="noopener">IMPACT 2026 @ ACM MM &middot; 10 Nov &middot; Rio de Janeiro</a></li>
           </ul>
         </div>
 
@@ -1163,7 +1234,7 @@
 
       <div class="pub-group-head">
         <h3>IMPACT 2026 Workshop &middot; ACM Multimedia 2026</h3>
-        <p>Accepted papers at IMPACT: Impact-aware Multimodal Persuasive Analysis and Contextual Trust, Rio de Janeiro, Brazil, 10&ndash;14 November 2026.</p>
+        <p>Our papers in the programme of IMPACT: Impact-aware Multimodal Persuasive Analysis and Contextual Trust, held at ACM Multimedia 2026 in Rio de Janeiro, Brazil, on 10 November 2026.</p>
       </div>
 
       <article class="pub-item">
@@ -1284,8 +1355,8 @@
       <article class="panel card">
         <span class="tag">ACM MM 2026</span>
         <h3>IMPACT: Impact-aware Multimodal Persuasive Analysis and Contextual Trust</h3>
-        <p>An ACM Multimedia 2026 workshop on multimedia-native, persuasion-optimised misinformation, contextual trust, provenance, robustness and human-centred verification.</p>
-        <p class="meta">ACM Multimedia 2026 &middot; Rio de Janeiro, Brazil &middot; 10&ndash;14 November 2026</p>
+        <p>A full-day ACM Multimedia 2026 workshop on multimedia-native, persuasion-optimised misinformation, contextual trust, provenance, robustness and human-centred verification, with four keynotes, eight accepted papers and the T-IMPACT Challenge.</p>
+        <p class="meta">ACM Multimedia 2026 &middot; Rio de Janeiro, Brazil &middot; 10 November 2026</p>
         <div class="links">
           <a class="link" href="https://impact-initiative.github.io/" target="_blank" rel="noopener">Workshop page &rarr;</a>
           <a class="link" href="#publications">Accepted papers &rarr;</a>
@@ -1293,13 +1364,20 @@
       </article>
 
       <article class="panel card">
+        <span class="tag">UQ Cyber &middot; AEA Ignite</span>
+        <h3>Next Generation Forensic Readiness for Building Trust in Social Communications</h3>
+        <p>A one-day workshop across digital forensics and investigative readiness, AI verification and trustworthy communications, and cyber resilience and compliance, with keynotes from Rapid7, NFSU, CyberAgile and IIT Kharagpur, a hands-on forensics session and student project demos including the APMM showcase.</p>
+        <p class="meta">Hawken Engineering Building, UQ St Lucia &middot; 18 November 2026</p>
+        <div class="links"><a class="link" href="https://impact-initiative.github.io/Forensic-Readiness/" target="_blank" rel="noopener">Workshop site &rarr;</a></div>
+      </article>
+
+      <article class="panel card">
         <span class="tag">SDLT 2026</span>
         <h3>10th Symposium on Distributed Ledger Technology</h3>
-        <p>A forum for researchers, industry and policymakers across consensus and scalability, smart contracts, blockchain forensics and threat intelligence, decentralised identity, and post-quantum ledgers. Dr Priyanka Singh is a General Chair; proceedings appear in Springer's CCIS series.</p>
-        <p class="meta">UQ St Lucia &middot; Brisbane, Australia &middot; 19&ndash;20 November 2026</p>
+        <p>A forum for researchers, industry and policymakers across consensus and scalability, smart contracts, blockchain forensics and threat intelligence, decentralised identity, and post-quantum ledgers. Dr Priyanka Singh served as a General Chair; proceedings appear in Springer's CCIS series.</p>
+        <p class="meta">Hawken Engineering Building, UQ St Lucia &middot; 19&ndash;20 November 2026</p>
         <div class="links">
           <a class="link" href="https://symposium-dlt.org/10th/" target="_blank" rel="noopener">Symposium website &rarr;</a>
-          <a class="link" href="https://meteor.springer.com/SDLT2026" target="_blank" rel="noopener">Call for papers &rarr;</a>
         </div>
       </article>
 
@@ -1374,6 +1452,35 @@
     </div>
 
     <div class="gallery-grid">
+      <!-- November 2026 events: each tile hides until its photo exists -->
+      <article class="gallery-item" data-optional-media data-gallery-image="SDLT1" data-caption="10th Symposium on Distributed Ledger Technology, Hawken Engineering Building, UQ St Lucia, 19&ndash;20 November 2026.">
+        <div class="gallery-thumb">
+          <img src="images/SDLT1.jpg" alt="SDLT 2026 at UQ St Lucia" loading="lazy" />
+        </div>
+        <div class="gallery-caption">SDLT 2026 &middot; UQ St Lucia</div>
+      </article>
+
+      <article class="gallery-item" data-optional-media data-gallery-image="Forensic2" data-caption="Next Generation Forensic Readiness for Building Trust in Social Communications, UQ, 18 November 2026.">
+        <div class="gallery-thumb">
+          <img src="images/Forensic2.jpg" alt="Speakers and participants at the Forensic Readiness Workshop at UQ" loading="lazy" />
+        </div>
+        <div class="gallery-caption">Forensic Readiness Workshop &middot; November 2026</div>
+      </article>
+
+      <article class="gallery-item" data-optional-media data-gallery-image="IMPACT3" data-caption="IMPACT 2026 workshop at ACM Multimedia 2026, Rio de Janeiro, 10 November 2026.">
+        <div class="gallery-thumb">
+          <img src="images/IMPACT3.jpg" alt="IMPACT 2026 organisers and speakers at ACM Multimedia, Rio de Janeiro" loading="lazy" />
+        </div>
+        <div class="gallery-caption">IMPACT 2026 &middot; Rio de Janeiro</div>
+      </article>
+
+      <article class="gallery-item" data-optional-media data-gallery-image="IMPACT5" data-caption="Christ the Redeemer, Rio de Janeiro, during ACM Multimedia 2026.">
+        <div class="gallery-thumb">
+          <img src="images/IMPACT5.jpg" alt="Christ the Redeemer statue, Rio de Janeiro" loading="lazy" />
+        </div>
+        <div class="gallery-caption">Rio de Janeiro &middot; ACM Multimedia 2026</div>
+      </article>
+
       <article class="gallery-item" data-optional-media data-gallery-image="cysea" data-caption="Participants at the CySEA Academic Workshop, 23 September 2026, bringing together cyber security academics from universities across Australia.">
         <div class="gallery-thumb">
           <img src="images/cysea.jpg" alt="Participants at the CySEA Academic Workshop" loading="lazy" />
@@ -1637,7 +1744,12 @@
     document.querySelectorAll('[data-optional-media]').forEach(block => {
       const img = block.querySelector('img');
       if (!img) return;
-      const hide = () => { block.style.display = 'none'; };
+      const hide = () => {
+        block.style.display = 'none';
+        /* If every photo in a two-up grid is missing, hide the grid too */
+        const grid = block.parentElement && block.parentElement.closest('.post-media.grid-2');
+        if (grid && Array.from(grid.children).every(c => c.style.display === 'none')) grid.style.display = 'none';
+      };
       img.addEventListener('error', hide);
       if (img.complete && img.naturalWidth === 0) hide();
     });
